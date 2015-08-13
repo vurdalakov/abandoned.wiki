@@ -17,7 +17,7 @@ Note: Currently this program does not support downloading of private albums. Aut
 
 ### Download
 
-Version 1.03 is now available for [download](https://github.com/vurdalakov/abandoned/tree/master/gpalbum/bin/gpalbum103.zip). It may need [Microsoft .NET Framework 2.0]([http://www.microsoft.com/downloads/details.aspx?familyid=0856eacb-4362-4b0d-8edd-aab15c5e04f5&displaylang=en) to be installed on some old systems.
+Version 1.03 is now available for [download](https://github.com/vurdalakov/abandoned/raw/master/gpalbum/bin/gpalbum103.zip). It may need [Microsoft .NET Framework 2.0]([http://www.microsoft.com/downloads/details.aspx?familyid=0856eacb-4362-4b0d-8edd-aab15c5e04f5&displaylang=en) to be installed on some old systems.
 
 ### Version history
 
@@ -28,7 +28,7 @@ Version 1.03 is now available for [download](https://github.com/vurdalakov/aband
 
 ### Screenshot
 
-![Screenshot]((https://github.com/vurdalakov/abandoned/wiki/images/gpalbum/screenshot01.jpg)
+![Screenshot](https://github.com/vurdalakov/abandoned/wiki/images/gpalbum/screenshot01.jpg)
 
 ### License
 
