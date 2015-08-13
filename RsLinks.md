@@ -1,4 +1,4 @@
-##### About
+### About
 
 <img src="https://github.com/vurdalakov/abandoned/wiki/images/rslinks/rslinks_logo.png" align="right"></img>
 
@@ -6,13 +6,15 @@
 
 It also strikes out broken RapidShare links and shows number of valid and broken RapidShare links in the Firefox statusbar.
 
-##### Download
+This project has been exported from [Google Code](https://code.google.com/p/rslinks/).
+
+### Download
 
 Download this add-on from Mozilla Add-ons site:
 
 https://addons.mozilla.org/en-US/firefox/addon/rs-links/
 
-##### Features
+### Features
 
   * Invalid or broken RapidShare links are **striked out** right on the web page.
 
@@ -24,12 +26,16 @@ https://addons.mozilla.org/en-US/firefox/addon/rs-links/
 
   * **Options** dialog (available from the context menu) allows to select action executed on double-click: copy to Clipboard or download all RapidShare links.
 
-##### Screenshots
+### Screenshots
 
 ![Screenshot 1](https://github.com/vurdalakov/abandoned/wiki/images/rslinks/screenshot1.png) ![Screenshot 2](https://github.com/vurdalakov/abandoned/wiki/images/rslinks/screenshot2.png) ![Screenshot 3](https://github.com/vurdalakov/abandoned/wiki/images/rslinks/screenshot3.png)
 
-##### Important
+### Important
 
 Download feature requires that **FlashGot** add-on is installed. If you don't have FlashGot add-on installed, you can download it [from Mozilla Add-ons site](https://addons.mozilla.org/en-US/firefox/addon/flashgot/).
 
 [![](http://wiki.rslinks.googlecode.com/hg/images/softpedia_free_award_f.gif)](http://www.softpedia.com/get/Internet/Internet-Applications-Addons/Mozilla-Extensions/RS-Links.shtml)
+
+### License
+
+Distributed under the [GNU Lesser GPL](http://www.gnu.org/licenses/lgpl.html).
