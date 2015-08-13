@@ -1,6 +1,6 @@
-<img src="https://github.com/vurdalakov/abandoned/wiki/images/rslinks/rslinks_logo.png" align="right"></img>
-
 ##### About
+
+<img src="https://github.com/vurdalakov/abandoned/wiki/images/rslinks/rslinks_logo.png" align="right"></img>
 
 **RS Links** is a Firefox add-on that copies to Clipboard or downloads all [[RapidShare]] links from the current page with one mouse click.
 
