@@ -1,4 +1,4 @@
-<img src="https://github.com/vurdalakov/abandoned/wiki/images/rslinks/rslinks_logo.jpg" align="right"></img>
+<img src="https://github.com/vurdalakov/abandoned/wiki/images/rslinks/rslinks_logo.png" align="right"></img>
 
 ##### About
 
