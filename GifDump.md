@@ -4,6 +4,8 @@
 
 It is an example of using [[GifDotNet]] GIF image processing class library.
 
+This tool is part of [`dostools` collection](https://github.com/vurdalakov/dostools).
+
 ### Sample output
 
 ```
