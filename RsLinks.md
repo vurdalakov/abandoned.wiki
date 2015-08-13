@@ -1,12 +1,15 @@
+<img src="https://github.com/vurdalakov/abandoned/wiki/images/rslinks/rapidshare_logo.jpg" align="right"></img>
+
 ##### About
 
-**RS Links** is a Firefox add-on that copies to Clipboard or downloads all RapidShare links from the current page with one mouse click.
+**RS Links** is a Firefox add-on that copies to Clipboard or downloads all [[RapidShare]] links from the current page with one mouse click.
 
 It also strikes out broken RapidShare links and shows number of valid and broken RapidShare links in the Firefox statusbar.
 
 ##### Download
 
 Download this add-on from Mozilla Add-ons site:
+
 https://addons.mozilla.org/en-US/firefox/addon/rs-links/
 
 ##### Features
@@ -23,7 +26,7 @@ https://addons.mozilla.org/en-US/firefox/addon/rs-links/
 
 ##### Screenshots
 
-![Screenshot 1](https://github.com/vurdalakov/abandoned/wiki/rslinks/screenshot1.png) ![Screenshot 2](https://github.com/vurdalakov/abandoned/wiki/rslinks/screenshot2.png) ![Screenshot 3](https://github.com/vurdalakov/abandoned/wiki/rslinks/screenshot3.png)
+![Screenshot 1](https://github.com/vurdalakov/abandoned/wiki/images/rslinks/screenshot1.png) ![Screenshot 2](https://github.com/vurdalakov/abandoned/wiki/images/rslinks/screenshot2.png) ![Screenshot 3](https://github.com/vurdalakov/abandoned/wiki/images/rslinks/screenshot3.png)
 
 ##### Important
 
