@@ -4,7 +4,7 @@ So far there is no official way to download entire photo album from [Google+](ht
 
 This small program helps you to do that.
 
-This project has been exported from [Google Code](https://code.google.com/p/morsemc/).
+This project has been exported from [Google Code](https://code.google.com/p/gpalbum/).
 
 ### Instructions
 
